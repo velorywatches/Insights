@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velorywatches.github.io/Insights/sitemap.xml
